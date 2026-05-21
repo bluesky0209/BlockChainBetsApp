@@ -1,0 +1,35 @@
+* {
+  $scrollRound : 10px;
+  $scrollWidth : 5px;
+  $scrollHeight: 0px;
+  $scrollBG_track : #4443438e;
+  $scrollBG_thumb : #10100fa9;
+
+  box-sizing: border-box;
+  scrollbar-width: $scrollWidth;
+
+  &::-webkit-scrollbar {
+    width: $scrollWidth;
+    height: $scrollHeight;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: $scrollBG_track;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    border-radius: $scrollRound;
+    background-color: $scrollBG_thumb;
+  }
+}
+
+html,
+body {
+  margin: 0px;
+  padding: 0px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  font-size: 15px;
+  font-family: ui-sans-serif, system-ui;
+}
